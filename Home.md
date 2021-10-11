@@ -1,6 +1,10 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.1
+* added Column::clean method
+* support custom null value in CSV file parsing
+* added InstantColumn
 ## Version 1.1.0
 * JPMS and Maven modularization
 ## Version 1.0.0
