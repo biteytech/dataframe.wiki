@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.2
+* added Column::filter method
+* performance improvements
 ## Version 1.1.1
 * added Column::clean method
 * support custom null value in CSV file parsing
