@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.3
+* proper handling of key column in select/dropColumns
 ## Version 1.1.2
 * added Column::filter method
 * performance improvements
