@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.4
+* improved support for direct allocation mode (`-Dtech.bitey.allocateDirect=true`) by reducing large heap allocations
 ## Version 1.1.3
 * proper handling of key column in select/dropColumns
 ## Version 1.1.2
