@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.5
+* fixed bug in `NonNullVarLenColumn::checkDistinct`
+* added support for `DataFrame.asResultSet().getMetaData()`
 ## Version 1.1.4
 * improved support for direct allocation mode (`-Dtech.bitey.allocateDirect=true`) by reducing large heap allocations
 ## Version 1.1.3
