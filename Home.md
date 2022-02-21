@@ -1,6 +1,10 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.6
+* added specialized `evaluate` method to primitive column types
+* added specialized `clean` and `filter` methods to Byte/Short/FloatColumn
+* updated `clean` and `filter` for NormalStringColumn
 ## Version 1.1.5
 * fixed bug in `NonNullVarLenColumn::checkDistinct`
 * added support for `DataFrame.asResultSet().getMetaData()`
