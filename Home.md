@@ -1,6 +1,10 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.1.7
+* improved implementation of `StringColumn::normalize`
+* optimized sorting of ASCII-only string columns
+* rewrote NonNullUuidColumn to support ~2^31 elements (previously limited to ~2^30)
 ## Version 1.1.6
 * added specialized `evaluate` method to primitive column types
 * added specialized clean and filter methods to Byte/Short/FloatColumn
