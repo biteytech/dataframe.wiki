@@ -1,6 +1,12 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.0
+* **requires Java 17**
+* fully support columns with up to ~2^31 elements
+* `StringColumn` supports any amount of text data (previously limited to 2 GB)
+* sealed `DataFrame` interface
+* replaced Joda-Beans with Java records
 ## Version 1.1.7
 * improved implementation of `StringColumn::normalize`
 * optimized sorting of ASCII-only string columns
