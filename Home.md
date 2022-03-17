@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.1
+improved support for `NormalStringColumn`
 ## Version 1.2.0
 * **requires Java 17**
 * fully support columns with up to ~2^31 elements
