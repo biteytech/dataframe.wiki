@@ -5,7 +5,7 @@ Welcome to the dataframe wiki!
 * added `BlobColumn`
 * reverted: optimized sorting of ASCII-only string columns
 ## Version 1.2.1
-improved support for `NormalStringColumn`
+* improved support for `NormalStringColumn`
 ## Version 1.2.0
 * **requires Java 17**
 * fully support columns with up to ~2^31 elements
