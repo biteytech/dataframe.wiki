@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.2
+* added `BlobColumn`
+* reverted: optimized sorting of ASCII-only string columns
 ## Version 1.2.1
 improved support for `NormalStringColumn`
 ## Version 1.2.0
@@ -30,7 +33,7 @@ improved support for `NormalStringColumn`
 ## Version 1.1.1
 * added Column::clean method
 * support custom null value in CSV file parsing
-* added InstantColumn
+* added `InstantColumn`
 ## Version 1.1.0
 * JPMS and Maven modularization
 ## Version 1.0.0
