@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.5
+* bug fixes for memory-mapped dataframes
 ## Version 1.2.4
 * support for memory-mapped dataframes
 * support for converting between Java records and `DataFrame`
