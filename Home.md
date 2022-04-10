@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.3
+* `NormalStringColumn` supports 65536 distinct values, up from 256
+* performance micro-optimizations
 ## Version 1.2.2
 * added `BlobColumn`
 * reverted: optimized sorting of ASCII-only string columns
