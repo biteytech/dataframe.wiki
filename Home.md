@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.4
+* support for memory-mapped dataframes
+* support for converting between Java records and `DataFrame`
 ## Version 1.2.3
 * `NormalStringColumn` supports 65536 distinct values, up from 256
 * performance micro-optimizations
