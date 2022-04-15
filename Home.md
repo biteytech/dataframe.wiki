@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.6
+* support for `NormalStringColumn` in `DataFrame::asResultSet`
 ## Version 1.2.5
 * bug fixes for memory-mapped dataframes
 ## Version 1.2.4
