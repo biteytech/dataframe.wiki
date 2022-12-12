@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Release Notes
+## Version 1.2.8
+* added missing getters to `DataFrame` and `Row`
 ## Version 1.2.7
 * added `FixedAsciiColumn`
 * updated `InstantColumn` to support ~2^31 elements (previously limited to ~2^31 / 3)
