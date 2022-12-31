@@ -1,6 +1,9 @@
 Welcome to the dataframe wiki!
 
-# Release Notes
+# Dataframe Release Notes
+## Version 1.2.9 (2022-12-31)
+* added `DataFrameToStringOptions`
+* added `DateColumn::of(int...)`
 ## Version 1.2.8
 * added missing getters to `DataFrame` and `Row`
 ## Version 1.2.7
