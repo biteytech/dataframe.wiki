@@ -1,6 +1,8 @@
 Welcome to the dataframe wiki!
 
 # Dataframe Release Notes
+## Version 1.2.11 (2023-06-18)
+* added `DataFrame::joinLeft(DataFrame, String[], String[])`
 ## Version 1.2.10 (2023-05-27)
 * bumped sqlite-jdbc to 3.41.2.2
 ## Version 1.2.9 (2022-12-31)
