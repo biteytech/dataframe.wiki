@@ -1,6 +1,16 @@
 Welcome to the dataframe wiki!
 
 # Dataframe Release Notes
+## Version 1.2.12 (2026-12-05)
+* fixed incorrect row matches when joining on sliced fixed ASCII, UUID, or instant keys
+* fixed binary reads and memory mapping to reject truncated data
+* fixed grouping of decimal keys with different scales
+* fixed appending columns with different byte orders
+* fixed reading fixed ASCII string widths from big-endian binary files
+* fixed null padding in left joins when right-hand columns are sorted or distinct
+* fixed sorting and grouping on keys that contain nulls
+* preserved the distinction between empty strings and nulls in CSV round trips for normalized and fixed ASCII strings
+* fixed backward cursor movement with `ResultSet.relative()`
 ## Version 1.2.11 (2023-06-18)
 * added `DataFrame::joinLeft(DataFrame, String[], String[])`
 ## Version 1.2.10 (2023-05-27)
