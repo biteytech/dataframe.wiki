@@ -1,6 +1,18 @@
 Welcome to the dataframe wiki!
 
 # Dataframe Release Notes
+## Version 1.3.0 (2026-12-06)
+* **requires Java 25 or higher**
+* sped up sorting and grouping by string keys by caching decoded strings
+* optimized compound buffer equality and bulk writes, boolean filtering, and hash join setup
+* fixed normalized string builders to reject nulls when `NONNULL` is requested
+* corrected JDBC cursor state for empty results and made `ResultSet.getRow()` return zero after the last row
+* made JDBC getters throw `SQLException` for closed results and invalid column indexes or labels
+* fixed reading non-ASCII normalized string dictionaries from version 1 binary files
+* fixed source positions and error handling in bulk buffer copies
+* expanded regression coverage for binary compatibility, buffer boundaries, joins, and grouping
+* added an opt-in [JMH benchmark suite](https://github.com/biteytech/dataframe/blob/v1.3.0/dataframe/dataframe-benchmarks/README.md)
+* updated test dependencies and Maven build plugins
 ## Version 1.2.12 (2026-12-05)
 * fixed incorrect row matches when joining on sliced fixed ASCII, UUID, or instant keys
 * fixed binary reads and memory mapping to reject truncated data
