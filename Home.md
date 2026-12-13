@@ -1,6 +1,15 @@
 Welcome to the dataframe wiki!
 
 # Dataframe Release Notes
+## Version 1.3.1 (2026-12-12)
+* added built-in `GroupByReduction.count()` and `sumLong(String)`, which can aggregate in one pass
+* reused full buffer chunks when growing variable-length columns and added `ensureByteCapacity(long)` to their builders
+* fixed overlapping bulk buffer copies and enforced logical limits on absolute access
+* fixed column equality and hash codes for Java lists, slices, and columns stored in different byte orders
+* made binary memory mapping read-only and preserved file contents when reading sliced columns
+* added typed JDBC `ResultSet.getObject` getters and SQL column type metadata
+* preserved SQL aliases when caching query results and fixed JDBC round trips for instants, dates, and null blobs
+* expanded regression coverage and ran shared JDBC integration tests on SQLite and H2
 ## Version 1.3.0 (2026-12-06)
 * **requires Java 25 or higher**
 * sped up sorting and grouping by string keys by caching decoded strings
